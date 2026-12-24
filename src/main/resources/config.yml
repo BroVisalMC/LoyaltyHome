@@ -1,1 +1,32 @@
+# កែរួច វាយ: /lhreload
 
+# រយៈពេលរង់ចាំមុន teleport (វិនាទី)
+warmup-seconds: 5
+# រយៈពេលមុនអាចប្រើ /home ម្ដងទៀត (600 = 10 នាទី)
+cooldown-seconds: 600
+# បោះបង់ teleport ពេលអ្នកលេងដើរ ឬរងរបួស
+cancel-on-move: true
+cancel-on-damage: true
+
+# ចំនួន home តាមកម្រិត LoyaltyUP (កម្រិត: ចំនួន home)
+homes-per-level:
+  1: 1
+  2: 2
+  3: 3
+  5: 5
+  10: 10
+
+messages:
+  wait: "&fDo not move..."
+  set: "&aHome '%home%' saved!"
+  deleted: "&eHome '%home%' deleted."
+  list: "&6Homes (%count%/%max%): &f%homes%"
+  limit: "&cYou can only have %max% home(s). Level up to get more!"
+  no-home: "&cHome '%home%' not found."
+  no-world: "&cThat world is not available."
+  bad-name: "&cUse only a-z, 0-9 and _ (max 16)."
+  cooldown: "&cWait %time% before using /home again."
+  already: "&eAlready teleporting..."
+  moved: "&cTeleport cancelled: you moved."
+  damaged: "&cTeleport cancelled: you took damage."
+  failed: "&cTeleport failed."
