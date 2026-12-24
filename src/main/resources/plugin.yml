@@ -1,1 +1,22 @@
-
+name: LoyaltyHome
+version: '1.0'
+main: me.loyaltymc.loyaltyhome.LoyaltyHome
+api-version: '1.21'
+softdepend: [LoyaltyUP]
+commands:
+  sethome:
+    usage: /sethome [name]
+  home:
+    usage: /home [name]
+  delhome:
+    usage: /delhome [name]
+  homes:
+    usage: /homes
+  lhreload:
+    usage: /lhreload
+    permission: loyaltyhome.admin
+permissions:
+  loyaltyhome.admin:
+    default: op
+  loyaltyhome.bypass:
+    default: false
